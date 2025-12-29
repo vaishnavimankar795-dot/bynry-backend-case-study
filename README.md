@@ -1,43 +1,79 @@
 # Bynry Backend Case Study – StockFlow
 
-## Overview
-This repository contains my solutions for the Backend Engineering Intern case study at Bynry Inc. The case study focuses on code review, database design, and API implementation for a B2B inventory management system.
+## 📌 Overview
+This repository contains my solution for the **Backend Engineering Intern case study at Bynry Inc**.  
+The case study focuses on **backend code review, database design, and API development** for a B2B inventory management system used by utility companies.
+
+The solution emphasizes **clean backend logic, data integrity, scalability, and real-world assumptions**.
 
 ---
 
-## Part 1: Code Review & Debugging
-- Identified issues related to input validation, SKU uniqueness, database consistency, and scalability.
-- Provided a corrected implementation with safer database operations and error handling.
+## 📄 Case Study Write-up (MANDATORY)
+Detailed explanations, assumptions, schema design, and reasoning are documented here:
 
-File: `src/create_product.py`
+👉 **Google Doc Link:**  
+https://docs.google.com/document/d/18jsYySLDGiegypJMG2TuH7G9N5MW1_9fQdQx-Yk43gw/edit?usp=sharing  
 
----
-
-## Part 2: Database Design
-- Designed a scalable schema to support multi-warehouse inventory, suppliers, and product bundles.
-- Identified missing requirements and documented assumptions.
-
-(Details explained in the submitted Google Document.)
+**Access:** Anyone with the link (Viewer)
 
 ---
 
-## Part 3: Low-Stock Alerts API
-- Implemented an API endpoint to fetch low-stock alerts per company.
-- Handled multiple warehouses, supplier details, and edge cases.
+## 🧩 Part 1: Code Review & Debugging
+Reviewed an existing product creation API and identified issues related to:
+- Missing input validation
+- SKU uniqueness handling
+- Transaction safety
+- Error handling and rollback
+- Data consistency
 
-File: `src/low_stock_alerts.py`
+A corrected and improved implementation was provided with:
+- Required field validation
+- SKU uniqueness checks
+- Safe database session handling
+- Optional inventory creation logic
+
+📁 File: `src/create_product.py`
 
 ---
 
-## Assumptions
-- Products have configurable low-stock thresholds.
-- Recent sales are defined within the last 30 days.
-- Each product has at least one supplier.
-- Average daily sales are available for stockout calculation.
+## 🗄️ Part 2: Database Design
+Designed a scalable and normalized database schema to support:
+- Multiple companies and warehouses
+- Product inventory tracking
+- Supplier relationships
+- Product bundles
+
+Also identified missing requirements and documented clear assumptions to handle real-world edge cases.
+
+📌 **Detailed explanation available in the Google Doc.**
 
 ---
 
-## Tech Stack
+## 🚨 Part 3: Low-Stock Alerts API
+Implemented an API endpoint to generate **low-stock alerts per company**, considering:
+- Multiple warehouses
+- Product-wise thresholds
+- Recent sales activity
+- Supplier details
+- Estimated days until stock-out
+
+Handled edge cases such as:
+- Products without recent sales
+- Zero or missing average daily sales
+
+📁 File: `src/low_stock_alerts.py`
+
+---
+
+## 🧠 Assumptions
+- Low-stock thresholds are configurable per product type.
+- Recent sales are defined as sales within the last 30 days.
+- Each product has at least one primary supplier.
+- Average daily sales data is available for stock-out estimation.
+
+---
+
+## 🛠️ Tech Stack
 - Python
 - Flask
 - SQLAlchemy
@@ -45,5 +81,5 @@ File: `src/low_stock_alerts.py`
 
 ---
 
-## Notes
-This implementation focuses on clarity, correctness, and real-world backend design considerations rather than production deployment.
+## 📝 Notes
+This implementation focuses on **backend correctness, readability, and real-world design decisions**, rather than production deployment or UI integration.
