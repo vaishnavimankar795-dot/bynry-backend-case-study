@@ -8,13 +8,13 @@ The solution emphasizes **clean backend logic, data integrity, scalability, and 
 
 ---
 
-## 📄 Case Study Write-up (MANDATORY)
+## 📄 Case Study Write-up 
 Detailed explanations, assumptions, schema design, and reasoning are documented here:
 
 👉 **Google Doc Link:**  
 https://docs.google.com/document/d/18jsYySLDGiegypJMG2TuH7G9N5MW1_9fQdQx-Yk43gw/edit?usp=sharing  
 
-**Access:** Anyone with the link (Viewer)
+
 
 ---
 
